@@ -1,0 +1,8 @@
+# Python 3.10 or 3.11 recommended
+numpy>=1.26
+opencv-python>=4.9
+scipy>=1.11
+onnxruntime-gpu>=1.17
+insightface>=0.7.3
+mediapipe>=0.10.14
+tqdm>=4.66
